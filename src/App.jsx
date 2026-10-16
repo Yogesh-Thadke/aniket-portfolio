@@ -10,7 +10,7 @@ import { Contact } from "./components/Contact";
 
 export default function App() {
   return (
-    <div className="font-sans scroll-smooth bg-gray-950 text-gray-100 min-h-screen">
+    <div className="portfolio-theme font-sans scroll-smooth bg-gray-950 text-gray-100 min-h-screen">
       <Header />
       <section id="hero"><Hero /></section>
       <section id="work"><WorkGallery /></section>

@@ -7,27 +7,27 @@ export const Services = () => {
     { 
       title: "Pre-Wedding Shoots", 
       desc: "Cinematic, romantic storytelling & breathtaking visuals crafted for your journey together.",
-      icon: "💍"
+      index: "01"
     },
     { 
       title: "Fashion Shoots", 
       desc: "High-glamour editorial styling & high-fashion lookbooks tailored for brands & models.",
-      icon: "✨"
+      index: "02"
     },
     { 
       title: "Commercial Video", 
       desc: "Punchy, cinematic reels and product brand films designed to captivate audiences.",
-      icon: "🎥"
+      index: "03"
     },
     { 
       title: "Event Coverage", 
       desc: "Dynamic live photo & video storytelling for corporate galas, concerts, and festivals.",
-      icon: "🎉"
+      index: "04"
     },
     { 
       title: "Portrait Sessions", 
       desc: "Distinctive character portraiture with expressive lighting and artistic flair.",
-      icon: "📸"
+      index: "05"
     },
   ];
 
@@ -50,12 +50,15 @@ export const Services = () => {
           {services.map((s, idx) => (
             <motion.div
               key={idx}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
               whileHover={{ scale: 1.03, y: -4 }}
-              transition={{ duration: 0.2 }}
-              className="p-8 bg-gray-800/80 hover:bg-gray-800 rounded-2xl border border-gray-700/60 hover:border-indigo-500/50 shadow-lg flex flex-col justify-between"
+              transition={{ duration: 0.55, delay: idx * 0.07, ease: [0.22, 1, 0.36, 1] }}
+              className="service-card p-8 bg-gray-800/80 hover:bg-gray-800 rounded-2xl border border-gray-700/60 hover:border-indigo-500/50 shadow-lg flex flex-col justify-between"
             >
               <div>
-                <div className="text-3xl mb-4">{s.icon}</div>
+                <div className="service-index mb-5" aria-hidden="true">{s.index}</div>
                 <h3 className="text-2xl font-playfair font-semibold text-white mb-3">{s.title}</h3>
                 <p className="text-gray-300 leading-relaxed text-sm md:text-base">{s.desc}</p>
               </div>

@@ -54,7 +54,7 @@ export const Feedback = () => {
       quote:
         "Aniket captured our pre-wedding shoot with pure magic. Every shot looks straight out of a Bollywood romance. His direction, ease behind the camera, and cinematic edits blew us away!",
       rating: 5,
-      avatar: "💍",
+      avatar: "RP",
     },
     {
       name: "Oracle Fitness Studio",
@@ -62,7 +62,7 @@ export const Feedback = () => {
       quote:
         "The promo reels and gym photography shot by Aniket boosted our social engagement tenfold. His lightning-fast cuts, lighting techniques, and attention to energy are unmatched.",
       rating: 5,
-      avatar: "⚡",
+      avatar: "OF",
     },
     {
       name: "Sneha Roy",
@@ -70,7 +70,7 @@ export const Feedback = () => {
       quote:
         "Working with Aniket on my editorial lookbook was an absolute breeze. He understands framing, mood, and how to bring out natural confidence. Highly recommended!",
       rating: 5,
-      avatar: "✨",
+      avatar: "SR",
     },
   ];
 
@@ -100,7 +100,7 @@ export const Feedback = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.15 }}
               whileHover={{ y: -6 }}
-              className="bg-gray-900/90 rounded-2xl p-8 border border-gray-800 shadow-xl flex flex-col justify-between relative group hover:border-indigo-500/40 transition-all duration-300"
+              className="feedback-card bg-gray-900/90 rounded-2xl p-8 border border-gray-800 shadow-xl flex flex-col justify-between relative group hover:border-indigo-500/40 transition-all duration-300"
             >
               <div>
                 {/* Rating stars */}
@@ -118,7 +118,7 @@ export const Feedback = () => {
 
               {/* Author info */}
               <div className="flex items-center gap-4 mt-8 pt-6 border-t border-gray-800/80">
-                <div className="w-11 h-11 rounded-full bg-indigo-950 border border-indigo-500/40 flex items-center justify-center text-xl">
+                <div className="testimonial-monogram w-11 h-11 rounded-full bg-indigo-950 border border-indigo-500/40 flex items-center justify-center text-sm tracking-wide">
                   {t.avatar}
                 </div>
                 <div>
@@ -143,7 +143,7 @@ export const Feedback = () => {
           
           {status === "success" ? (
             <div className="p-8 text-center bg-indigo-950/40 border border-indigo-500/50 rounded-xl">
-              <span className="text-4xl block mb-3">✅</span>
+              <span className="success-mark mb-3">RECEIVED</span>
               <h3 className="text-2xl font-playfair font-bold text-white mb-2">Feedback Submitted!</h3>
               <p className="text-gray-300 max-w-md mx-auto text-sm">
                 Thank you for sharing your experience. Your feedback has been sent directly to Aniket.
@@ -231,7 +231,7 @@ export const Feedback = () => {
                       : "bg-indigo-600 hover:bg-indigo-500 hover:shadow-indigo-500/25 active:scale-98"
                   }`}
                 >
-                  {status === "submitting" ? "Submitting..." : "Submit Feedback 💬"}
+                  {status === "submitting" ? "Submitting..." : "Submit Feedback"}
                 </button>
 
                 {errorMessage && (

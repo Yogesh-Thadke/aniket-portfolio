@@ -35,12 +35,16 @@ export const WorkGallery = () => {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 justify-center">
-          {categories.map((cat) => (
+          {categories.map((cat, idx) => (
             <motion.div
               key={cat.name}
+              initial={{ opacity: 0, y: 22 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.15 }}
               whileHover={{ scale: 1.03, y: -4 }}
               whileTap={{ scale: 0.98 }}
-              className="cursor-pointer h-64 rounded-2xl overflow-hidden bg-gray-800 relative group shadow-xl border border-gray-800 hover:border-indigo-500/50 transition-all duration-300"
+              transition={{ duration: 0.55, delay: idx * 0.07, ease: [0.22, 1, 0.36, 1] }}
+              className="portfolio-card cursor-pointer h-64 rounded-2xl overflow-hidden bg-gray-800 relative group shadow-xl border border-gray-800 hover:border-indigo-500/50 transition-all duration-300"
               onClick={() => setOpenCategory(cat.name)}
             >
               {cat.cover ? (
@@ -52,7 +56,10 @@ export const WorkGallery = () => {
                 />
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center text-gray-500 bg-gray-950">
-                  <span className="text-3xl mb-2">🎬</span>
+                  <svg className="mb-3 h-8 w-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                    <rect x="4" y="7" width="24" height="18" rx="2" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="m13 12 7 4-7 4v-8Z" fill="currentColor" />
+                  </svg>
                   <span className="text-sm">View Media</span>
                 </div>
               )}

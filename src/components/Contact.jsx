@@ -76,9 +76,9 @@ export const Contact = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-12 text-center">
           <a
             href="mailto:aniketkadam4082@gmail.com"
-            className="p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-indigo-500 transition-all group"
+            className="contact-card p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-indigo-500 transition-all group"
           >
-            <span className="text-2xl block mb-1">✉️</span>
+            <span className="contact-index block mb-2">01</span>
             <span className="text-xs uppercase tracking-wider text-gray-400 block mb-1">Email Me</span>
             <span className="text-sm font-medium text-white group-hover:text-indigo-300 break-words">
               aniketkadam4082@gmail.com
@@ -89,9 +89,9 @@ export const Contact = () => {
             href="https://wa.me/918261926556"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-green-500 transition-all group"
+            className="contact-card p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-green-500 transition-all group"
           >
-            <span className="text-2xl block mb-1">💬</span>
+            <span className="contact-index block mb-2">02</span>
             <span className="text-xs uppercase tracking-wider text-gray-400 block mb-1">Phone / WhatsApp</span>
             <span className="text-sm font-medium text-white group-hover:text-green-300">
               +91 82619 26556
@@ -102,9 +102,9 @@ export const Contact = () => {
             href="https://instagram.com/mr_click_kar"
             target="_blank"
             rel="noopener noreferrer"
-            className="p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-pink-500 transition-all group"
+            className="contact-card p-5 rounded-2xl bg-gray-800/90 border border-gray-700/60 hover:border-pink-500 transition-all group"
           >
-            <span className="text-2xl block mb-1">📸</span>
+            <span className="contact-index block mb-2">03</span>
             <span className="text-xs uppercase tracking-wider text-gray-400 block mb-1">Instagram</span>
             <span className="text-sm font-medium text-white group-hover:text-pink-300">
               @mr_click_kar
@@ -116,7 +116,7 @@ export const Contact = () => {
         <div className="bg-gray-950 p-6 md:p-10 rounded-2xl border border-gray-800 shadow-2xl">
           {status === "success" ? (
             <div className="p-8 text-center bg-indigo-950/40 border border-indigo-500/50 rounded-xl">
-              <span className="text-4xl block mb-3">✅</span>
+              <span className="success-mark mb-3">MESSAGE SENT</span>
               <h3 className="text-2xl font-playfair font-bold text-white mb-2">Message Sent Successfully!</h3>
               <p className="text-gray-300 max-w-md mx-auto text-sm">
                 Thank you! Your message has been delivered directly to <span className="text-indigo-300 font-semibold">aniketkadam4082@gmail.com</span>. I will get back to you shortly!

@@ -17,7 +17,7 @@ export default function Header() {
   };
 
   return (
-    <header className="bg-gray-900/90 backdrop-blur-md text-white py-3.5 px-4 sticky top-0 z-40 shadow-lg border-b border-gray-800">
+    <header className="site-header bg-gray-900/90 backdrop-blur-md text-white py-3.5 px-4 sticky top-0 z-40 shadow-lg border-b border-gray-800">
       <nav className="max-w-6xl mx-auto flex items-center justify-between">
         {/* Brand Name Logo */}
         <a
@@ -35,7 +35,7 @@ export default function Header() {
               key={s.id}
               href={`#${s.id}`}
               onClick={(e) => handleClick(e, s.id)}
-              className="text-gray-300 hover:text-white transition-colors"
+              className="site-nav-link text-gray-300 hover:text-white transition-colors"
             >
               {s.label}
             </a>
