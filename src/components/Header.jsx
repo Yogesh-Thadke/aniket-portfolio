@@ -1,7 +1,13 @@
 // src/components/Header.jsx
 import React from "react";
 
-export default function Header() {
+const palettes = [
+  { id: "warm", label: "Warm ivory and bronze", color: "#96764a" },
+  { id: "forest", label: "Forest, cream and copper", color: "#a36c4c" },
+  { id: "slate", label: "Slate and brass", color: "#8a744b" },
+];
+
+export default function Header({ theme, onThemeChange }) {
   const sections = [
     { id: "work", label: "Work" },
     { id: "services", label: "Services" },
@@ -28,8 +34,24 @@ export default function Header() {
           Aniket<span className="text-indigo-500">.</span>
         </a>
 
+        <div className="palette-switcher" role="group" aria-label="Color palette">
+          <span className="palette-switcher-label">Palette</span>
+          {palettes.map((palette) => (
+            <button
+              key={palette.id}
+              type="button"
+              className={`palette-swatch${theme === palette.id ? " is-selected" : ""}`}
+              style={{ "--swatch-color": palette.color }}
+              aria-label={palette.label}
+              aria-pressed={theme === palette.id}
+              title={palette.label}
+              onClick={() => onThemeChange(palette.id)}
+            />
+          ))}
+        </div>
+
         {/* Links */}
-        <div className="flex items-center space-x-6 text-sm font-medium">
+        <div className="flex items-center gap-4 lg:gap-6 text-sm font-medium">
           {sections.map((s) => (
             <a
               key={s.id}
